@@ -57,7 +57,7 @@ else
   # ---------- Формат 2: key=value ----------
   declare -A OPTS=()
   while IFS='=' read -r key val || [[ -n "$key" ]]; do
-    key="${key%" ${key##*[![:space:]]}"}"        # trim справа
+    key="${key%"${key##*[![:space:]]}"}"        # trim справа
     key="${key#"${key%%[![:space:]]*}"}"        # trim слева
     val="${val%$'\r'}"                          # убрать \r (Windows)
     [[ -z "$key" || "$key" == \#* ]] && continue
