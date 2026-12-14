@@ -1,0 +1,11 @@
+# Параметры подключения к FTP-хостингу (формат 2 — пароль обычный).
+# Скопируйте файл, заполните свои значения и запустите:
+#   mafiann-config-install.sh mafiann.params
+#
+# ПРОБЕЛОВ вокруг = НЕ ставить!
+host=s16.cishost.ru
+port=21
+user=ВАШ_ЛОГИН
+pass=ВАШ_ПАРОЛЬ
+tls=false
+explicit_tls=true
